@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="Все репозитории →">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="All repositories →">
 <defs><style>.t{font-family:'Segoe UI', 'Trebuchet MS', 'DejaVu Sans', Verdana, sans-serif;} .m{font-family:Consolas, 'DejaVu Sans Mono', 'Courier New', monospace;}</style></defs>
 <path d="M0,0 H556 L580,24 V190 H24 L0,166 Z" fill="#132338" stroke="#2b4766" stroke-width="2"/>
 <path d="M556,0 L580,24" stroke="#f0b43c" stroke-width="3"/>
 <path d="M0,166 L24,190" stroke="#f0b43c" stroke-width="3"/>
-<text x="28" y="50" class="t" font-size="23" font-weight="700" fill="#f0b43c">Все репозитории →</text>
+<text x="28" y="50" class="t" font-size="23" font-weight="700" fill="#f0b43c">All repositories →</text>
 <text x="546" y="48" text-anchor="end" class="m" font-size="13" fill="#8ea6bf">MAP</text>
-<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Остальные проекты, эксперименты и пакеты — в списке</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">репозиториев профиля.</text>
+<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Other projects, experiments and packages are in the</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">profile repository list.</text>
 <rect x="28" y="144" width="95" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="75.5" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">24+ repos</text>
 </svg>

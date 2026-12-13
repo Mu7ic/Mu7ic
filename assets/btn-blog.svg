@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="130" height="52" viewBox="0 0 130 52" role="img" aria-label="БЛОГ">
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="52" viewBox="0 0 130 52" role="img" aria-label="BLOG">
 <defs><style>.t{font-family:'Segoe UI', 'Trebuchet MS', 'DejaVu Sans', Verdana, sans-serif;}</style></defs>
 <path d="M0,0 H116 L130,14 V52 H14 L0,38 Z" fill="#132338" stroke="#f0b43c" stroke-width="2"/>
 <rect x="16" y="18" width="16" height="16" fill="#a78bfa" transform="rotate(45 24 26)"/>
-<text x="80.0" y="33" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#e6eef7">БЛОГ</text>
+<text x="80.0" y="33" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#e6eef7">BLOG</text>
 </svg>

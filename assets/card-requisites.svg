@@ -5,6 +5,6 @@
 <path d="M0,166 L24,190" stroke="#f0b43c" stroke-width="3"/>
 <text x="28" y="50" class="t" font-size="23" font-weight="700" fill="#f0b43c">laravel-russian-requisites</text>
 <text x="546" y="48" text-anchor="end" class="m" font-size="13" fill="#8ea6bf">QUEST 05</text>
-<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Правила валидации реквизитов РФ: ИНН, ОГРН, ОГРНИП,</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">КПП, СНИЛС, БИК и счета с контрольными цифрами.</text>
+<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Validation rules for Russian requisites: INN, OGRN,</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">OGRNIP, KPP, SNILS, BIK and accounts with check digits.</text>
 <rect x="28" y="144" width="77" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="66.5" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">Laravel</text><rect x="113" y="144" width="104" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="165.0" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">Validation</text>
 </svg>

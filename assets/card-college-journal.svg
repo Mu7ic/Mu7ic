@@ -5,6 +5,6 @@
 <path d="M0,166 L24,190" stroke="#f0b43c" stroke-width="3"/>
 <text x="28" y="50" class="t" font-size="23" font-weight="700" fill="#f0b43c">laravel-college-journal</text>
 <text x="546" y="48" text-anchor="end" class="m" font-size="13" fill="#8ea6bf">QUEST 01</text>
-<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Электронный журнал колледжа: журнал преподавателя,</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">посещаемость, кабинет студента и ведомости.</text>
+<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">College gradebook: teacher journal, attendance,</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">student dashboard and grade reports.</text>
 <rect x="28" y="144" width="77" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="66.5" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">Laravel</text><rect x="113" y="144" width="86" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="156.0" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">Filament</text><rect x="207" y="144" width="41" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="227.5" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">PHP</text>
 </svg>

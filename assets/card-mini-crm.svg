@@ -5,6 +5,6 @@
 <path d="M0,166 L24,190" stroke="#f0b43c" stroke-width="3"/>
 <text x="28" y="50" class="t" font-size="23" font-weight="700" fill="#f0b43c">laravel-mini-crm</text>
 <text x="546" y="48" text-anchor="end" class="m" font-size="13" fill="#8ea6bf">QUEST 02</text>
-<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Мини-CRM для отдела продаж: канбан-воронка, сделки,</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">задачи, заявки с сайта и отчёты.</text>
+<text x="28" y="92" class="t" font-size="17" fill="#8ea6bf">Mini CRM for a sales team: kanban pipeline, deals,</text><text x="28" y="118" class="t" font-size="17" fill="#8ea6bf">tasks, website leads and reports.</text>
 <rect x="28" y="144" width="104" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="80.0" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">Laravel 13</text><rect x="140" y="144" width="104" height="26" rx="3" fill="none" stroke="#2f7d99" stroke-width="1.5"/><text x="192.0" y="162" text-anchor="middle" class="m" font-size="13" fill="#7fe3ff">Filament 5</text>
 </svg>
