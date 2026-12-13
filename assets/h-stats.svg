@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="БОЕВАЯ СТАТИСТИКА">
+<defs><style>.t{font-family:'Segoe UI', 'Trebuchet MS', 'DejaVu Sans', Verdana, sans-serif;} .m{font-family:Consolas, 'DejaVu Sans Mono', 'Courier New', monospace;}
+.bar{animation:bar 2.8s ease-in-out infinite}@keyframes bar{0%,100%{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+<path d="M0,0 H1172 L1200,28 V72 H28 L0,44 Z" fill="#132338" stroke="#2b4766" stroke-width="2"/>
+<rect x="18" y="18" width="8" height="36" fill="#f0b43c" class="bar"/>
+<text x="44" y="47" class="m" font-size="20" fill="#7fe3ff">05 //</text>
+<text x="112" y="48" class="t" font-size="28" font-weight="700" fill="#e6eef7" letter-spacing="1">БОЕВАЯ СТАТИСТИКА</text>
+<text x="1152" y="45" text-anchor="end" class="m" font-size="15" fill="#8ea6bf" letter-spacing="2">BATTLE STATS</text>
+</svg>
